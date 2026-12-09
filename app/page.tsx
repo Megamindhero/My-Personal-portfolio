@@ -181,7 +181,7 @@ export default function Home() {
           <ul className="record">
             {experience.map((e, i) => (
               <li className="reveal" key={e.org} style={{ transitionDelay: `${i * 50}ms` }}>
-                <span className="org">{e.org}</span>
+                <span className="org">{e.url ? <a href={e.url} target="_blank" rel="noopener noreferrer" style={{ color: "inherit", textDecoration: "none", borderBottom: "1px solid currentColor" }}>{e.org} ↗</a> : e.org}</span>
                 <span className="role">
                   {e.role}
                   <em>{e.note}</em>
