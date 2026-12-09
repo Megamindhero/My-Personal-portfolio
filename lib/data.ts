@@ -14,6 +14,17 @@ export type Project = {
 
 export const projects: Project[] = [
   {
+    id: "frenlore",
+    name: "Frenlore",
+    url: "https://frenlore.netlify.app/",
+    date: "Dec 2026",
+    year: "2026",
+    kind: "SaaS",
+    line: "Mods and CMs log their daily work, get AI reports and build a CV from real numbers. Crypto payments built in.",
+    stack: ["Next.js", "Supabase", "Gemini", "NOWPayments"],
+    hue: "#ff5a1f",
+  },
+  {
     id: "qiss",
     name: "Qissbeauty",
     url: "https://qissbeautyworld.com/",
