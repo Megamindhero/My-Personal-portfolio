@@ -99,7 +99,8 @@ export const stats = [
   { value: "70%+", label: "Event participation", sub: "AMAs · SmartFox" },
 ];
 
-export const experience = [
+export const experience: { org: string; role: string; note: string; time: string; url?: string }[] = [
+  { org: "Frenlore", role: "Founder", note: "A tool for mods and CMs to log their work, get AI reports and build a CV", time: "Now", url: "https://frenlore.netlify.app/" },
   { org: "Falcon", role: "Community Lead & Tech Support", note: "The leading prediction market API. Community, onboarding and developer support", time: "Now" },
   { org: "Mitooshi", role: "Partner", note: "Launch videos & distribution for crypto projects", time: "Since 2026" },
   { org: "ReplicatsAI", role: "Lead Community Strategist", note: "600 → 3,000+ Discord, 400% DAU, weekly Vibe Spaces", time: "2025 to 2026" },
